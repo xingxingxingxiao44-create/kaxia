@@ -26,7 +26,7 @@ SillyTavern 网页版装法一样：扩展 → 安装扩展 → 填上面的链�
 
 扩展页 →「卡匣导入」：
 
-- **卡匣地址**：默认 `https://xingxingxingxiao44-create.github.io/xiaoshouji2/kaxia/`。用自己部署的卡匣（比如 workers.dev 链接）就改成那个。卡匣要 **v7.2 以上**才能接收。
+- **卡匣地址**：默认 `https://xingxingxingxiao44-create.github.io/kaxia/`。用自己部署的卡匣（比如 workers.dev 链接）就改成那个。卡匣要 **v7.2 以上**才能接收。
 - **打开卡匣**：在酒馆里全屏打开卡匣。
 
 ## 注意
