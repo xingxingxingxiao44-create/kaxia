@@ -10,14 +10,10 @@
    ```
    https://github.com/xingxingxingxiao44-create/kaxia
    ```
-   分支（branch）填：
-   ```
-   tt-extension
-   ```
-   一定要填分支，不填会装到别的东西。
+  分支留空就行。
 4. 装好后刷新/重开一次酒馆，扩展列表里能看到「卡匣导入」。
 
-SillyTavern 网页版装法一样：扩展 → 安装扩展 → 填上面的链接，分支填 `tt-extension`。
+SillyTavern 网页版装法一样：扩展 → 安装扩展 → 填上面的链接，分支留空。
 
 ## 用法
 
