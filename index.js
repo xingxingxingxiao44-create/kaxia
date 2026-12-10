@@ -1,7 +1,7 @@
 // 卡匣导入 · 把酒馆角色卡直接送进「卡匣」
 // SillyTavern / TauriTavern 第三方前端扩展（纯前端，无服务器插件）
 const MODULE = 'kaxia_tt';
-const DEFAULT_URL = 'https://xingxingxingxiao44-create.github.io/kaxia/';
+const DEFAULT_URL = 'https://xingxingxingxiao44-create.github.io/xiaoshouji2/kaxia/';
 const READY_TIMEOUT = 30000;
 const DONE_TIMEOUT = 90000;
 
